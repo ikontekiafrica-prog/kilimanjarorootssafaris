@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Kilimanjaro Roots Safaris</title>
+  <meta name="description" content="Contact Kilimanjaro Roots Safaris in Arusha and Moshi, Tanzania by phone, WhatsApp, email, or our online inquiry form." />
+  <link rel="icon" type="image/jpeg" href="logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="app-layout">
+    <div class="top-bar">
+      <div class="container top-bar__inner">
+        <div class="top-bar__tagline">
+          <i class="fa-solid fa-compass" aria-hidden="true"></i>
+          <span>Authentic Tanzania from the heart</span>
+        </div>
+        <div class="top-bar__contacts">
+          <a href="tel:+255726599601"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>0726 599 601</span></a>
+          <a href="mailto:kilimanjarorootssafaris@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>kilimanjarorootssafaris@gmail.com</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <nav class="container site-nav" aria-label="Primary navigation">
+        <a href="index.html" class="brand" aria-label="Kilimanjaro Roots Safaris home">
+          <img class="brand-logo" src="logo.jpeg" alt="Kilimanjaro Roots Safaris logo" width="56" height="56" />
+          <span class="brand-text">
+            <span class="brand-name">Kilimanjaro Roots</span>
+            <span class="brand-sub">Safaris &amp; Expeditions</span>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-controls="nav-menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="packages.html">Safari Packages</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="contact.html" class="is-active" aria-current="page">Contact</a>
+          </div>
+          <a href="free-quote.html" class="nav-action">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            <span>Get a Free Quote</span>
+          </a>
+        </div>
+
+        <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="main-content">
+      <section class="page-hero">
+        <div class="hero-bg-media" aria-hidden="true">
+          <img src="images/serengeti-giraffe.jpg" alt="Masai giraffe on the plains of Serengeti National Park" width="1280" height="853" />
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <span class="hero-eyebrow"><i class="fa-solid fa-comments" aria-hidden="true"></i><span>Talk To Our Team</span></span>
+          <h1>Contact Kilimanjaro Roots Safaris</h1>
+          <p class="hero-copy">
+            Have a question about seasons, park routes, packing, or private transfers? Reach our Arusha and Moshi planners directly.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-band section-band--tinted">
+        <div class="container form-layout">
+          <div class="form-card">
+            <p class="section-eyebrow">Send a Message</p>
+            <h2>Write to Our Local Desk</h2>
+            <p style="color: var(--text-muted); margin-bottom: 24px;">
+              Every message is answered personally by a Tanzania trip specialist, usually within 12 hours.
+            </p>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="contactName">Full Name *</label>
+                <input type="text" id="contactName" name="fullName" placeholder="e.g. Sarah Johnson" required />
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address *</label>
+                <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required />
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactPhone">Phone or WhatsApp *</label>
+                <input type="tel" id="contactPhone" name="phone" autocomplete="tel" placeholder="e.g. +255 726 599 601" required />
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject">Topic</label>
+                <select id="contactSubject" name="subject">
+                  <option value="General Safari Question">General Safari Question</option>
+                  <option value="Mount Kilimanjaro Trekking">Mount Kilimanjaro Trekking</option>
+                  <option value="Zanzibar Beach Extension">Zanzibar Beach Extension</option>
+                  <option value="Airport Transfers &amp; Logistics">Airport Transfers &amp; Logistics</option>
+                </select>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="contactMessage">Your Message *</label>
+                <textarea id="contactMessage" name="message" rows="6" placeholder="Share your questions, preferred dates, or ideas." required></textarea>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group full-width">
+                <button type="submit" class="primary-button">Send Message</button>
+              </div>
+            </form>
+          </div>
+
+          <aside>
+            <div class="form-sidebar-card">
+              <h3>Direct Contact Details</h3>
+              <ul class="contact-list">
+                <li>
+                  <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                  <div>
+                    <strong>Phone &amp; WhatsApp</strong><br />
+                    <a href="tel:+255726599601">+255 726 599 601 (0726 599 601)</a>
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                  <div>
+                    <strong>Email</strong><br />
+                    <a href="mailto:kilimanjarorootssafaris@gmail.com">kilimanjarorootssafaris@gmail.com</a>
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                  <div>
+                    <strong>Operations Base</strong><br />
+                    <span>Arusha &amp; Moshi, Northern Tanzania</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                  <div>
+                    <strong>Desk Hours</strong><br />
+                    <span>Daily, 07:30 to 21:00 EAT (UTC+3)</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="form-sidebar-card">
+              <h3>Looking for a Full Price Breakdown?</h3>
+              <p style="color: var(--text-muted); margin-bottom: 18px;">
+                Use our Free Quote planner to choose travel month, comfort tier, and specific parks for an itemized proposal.
+              </p>
+              <a href="free-quote.html" class="secondary-button full-width">Open Free Quote Form</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <div class="inquiry-modal" id="inquiryModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="inquiryModalTitle">
+      <div class="inquiry-modal__dialog">
+        <div class="inquiry-modal__icon"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+        <h2 id="inquiryModalTitle">Message Received</h2>
+        <p style="color: var(--text-muted); margin: 0;">
+          Thank you for contacting Kilimanjaro Roots Safaris. Our Arusha and Moshi planners will reply shortly.
+        </p>
+        <div class="inquiry-modal__summary" id="inquiryModalSummary"></div>
+        <button type="button" class="primary-button" id="closeInquiryModal">Close</button>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <a class="footer-brand" href="index.html">
+              <img src="logo.jpeg" alt="Kilimanjaro Roots Safaris" width="64" height="64" loading="lazy" />
+              <span>Kilimanjaro Roots Safaris</span>
+            </a>
+            <p>
+              Authentic Tanzania from the heart. Locally rooted wildlife safaris, Mount Kilimanjaro expeditions, and coastal Zanzibar holidays arranged directly from northern Tanzania.
+            </p>
+            <p class="footer-credentials">Private 4x4 Fleet | Certified Local Guides | Custom Routes</p>
+          </div>
+
+          <div class="footer-column">
+            <p class="footer-heading">Explore</p>
+            <nav class="footer-nav-clean" aria-label="Footer navigation">
+              <a href="index.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Home</a>
+              <a href="about.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> About Us</a>
+              <a href="packages.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Safari Packages</a>
+              <a href="destinations.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Destinations</a>
+              <a href="contact.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Contact</a>
+              <a href="free-quote.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Get a Free Quote</a>
+            </nav>
+          </div>
+
+          <div class="footer-column">
+            <p class="footer-heading">Arusha &amp; Moshi Desk</p>
+            <p>Speak directly with our safari planners for route advice, park timing, and custom quotes.</p>
+            <address class="footer-address-clean">
+              <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+255726599601">+255 726 599 601 (0726 599 601)</a></p>
+              <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:kilimanjarorootssafaris@gmail.com">kilimanjarorootssafaris@gmail.com</a></p>
+              <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <span>Arusha &amp; Moshi, Northern Tanzania</span></p>
+            </address>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Kilimanjaro Roots Safaris. All rights reserved.</span>
+          <div class="footer-social">
+            <a href="https://wa.me/255726599601" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="mailto:kilimanjarorootssafaris@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="floating-actions">
+      <a href="https://wa.me/255726599601?text=Hello%20Kilimanjaro%20Roots%20Safaris%2C%20I%20would%20like%20to%20inquire%20about%20a%20safari." target="_blank" rel="noopener noreferrer" class="floating-btn whatsapp-btn" aria-label="Chat with us on WhatsApp" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      </a>
+      <button type="button" class="floating-btn scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" title="Scroll to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

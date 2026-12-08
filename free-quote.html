@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get a Free Safari Quote | Kilimanjaro Roots Safaris</title>
+  <meta name="description" content="Request a free custom Tanzania safari or Kilimanjaro trekking quote from Kilimanjaro Roots Safaris with itemized park fees and lodge options." />
+  <link rel="icon" type="image/jpeg" href="logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="app-layout">
+    <div class="top-bar">
+      <div class="container top-bar__inner">
+        <div class="top-bar__tagline">
+          <i class="fa-solid fa-compass" aria-hidden="true"></i>
+          <span>Authentic Tanzania from the heart</span>
+        </div>
+        <div class="top-bar__contacts">
+          <a href="tel:+255726599601"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>0726 599 601</span></a>
+          <a href="mailto:kilimanjarorootssafaris@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>kilimanjarorootssafaris@gmail.com</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <nav class="container site-nav" aria-label="Primary navigation">
+        <a href="index.html" class="brand" aria-label="Kilimanjaro Roots Safaris home">
+          <img class="brand-logo" src="logo.jpeg" alt="Kilimanjaro Roots Safaris logo" width="56" height="56" />
+          <span class="brand-text">
+            <span class="brand-name">Kilimanjaro Roots</span>
+            <span class="brand-sub">Safaris &amp; Expeditions</span>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-controls="nav-menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="packages.html">Safari Packages</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <a href="free-quote.html" class="nav-action is-active" aria-current="page">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            <span>Get a Free Quote</span>
+          </a>
+        </div>
+
+        <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="main-content">
+      <section class="page-hero">
+        <div class="hero-bg-media" aria-hidden="true">
+          <img src="images/hero-kilimanjaro.jpg" alt="Mount Kilimanjaro peak above sunlit golden plains" width="1280" height="606" />
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <span class="hero-eyebrow"><i class="fa-solid fa-file-signature" aria-hidden="true"></i><span>Zero-Obligation Proposal</span></span>
+          <h1>Get a Free Safari Quote</h1>
+          <p class="hero-copy">
+            Share your dates, travel style, and preferred parks. We will send an itemized day-by-day quote within 12 hours.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-band section-band--tinted">
+        <div class="container">
+          <div class="cro-steps-card" aria-label="How our free quote process works">
+            <p class="section-eyebrow" style="margin-bottom: 4px;">Simple 3-Step Planning</p>
+            <div class="cro-steps-grid">
+              <div class="cro-step-item">
+                <strong>1. Tell Us Your Dates &amp; Preferences</strong>
+                <span>Pick an existing route or start from scratch with your group size and lodge style.</span>
+              </div>
+              <div class="cro-step-item">
+                <strong>2. Receive Your Personal Proposal</strong>
+                <span>Within 12 hours, our Arusha planners send lodge options and exact per-person pricing.</span>
+              </div>
+              <div class="cro-step-item">
+                <strong>3. Refine Until It Fits</strong>
+                <span>Adjust parks, flight connections, or accommodation tiers before confirming anything.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-layout">
+            <div class="form-card">
+              <h2>Your Trip Details</h2>
+              <p style="color: var(--text-muted); margin-bottom: 24px;">
+                Fields marked with * are required so we can prepare an accurate route and price estimate.
+              </p>
+
+              <form class="contact-form" id="freeQuoteForm" novalidate>
+                <div class="form-group">
+                  <label for="quoteName">Full Name *</label>
+                  <input type="text" id="quoteName" name="fullName" placeholder="e.g. David &amp; Claire Miller" required />
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="quoteEmail">Email Address *</label>
+                  <input type="email" id="quoteEmail" name="email" placeholder="you@example.com" required />
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="quotePhone">WhatsApp or Phone Number *</label>
+                  <input type="tel" id="quotePhone" name="phone" autocomplete="tel" placeholder="e.g. +1 555 234 5678" required />
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="quoteCountry">Country of Residence *</label>
+                  <input type="text" id="quoteCountry" name="country" placeholder="e.g. United Kingdom, USA, Germany" required />
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="quoteMonth">Preferred Travel Month</label>
+                  <select id="quoteMonth" name="travelMonth">
+                    <option value="Flexible Dates">Flexible Dates</option>
+                    <option value="January 2027">January 2027</option>
+                    <option value="February 2027">February 2027</option>
+                    <option value="March 2027">March 2027</option>
+                    <option value="April - May 2027">April - May 2027</option>
+                    <option value="June 2027">June 2027</option>
+                    <option value="July 2027">July 2027</option>
+                    <option value="August 2027">August 2027</option>
+                    <option value="September 2027">September 2027</option>
+                    <option value="October 2027">October 2027</option>
+                    <option value="November - December 2027">November - December 2027</option>
+                  </select>
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="quoteTravelers">Number of Travellers *</label>
+                  <input type="number" id="quoteTravelers" name="travelers" min="1" max="30" value="2" required />
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="quoteComfort">Accommodation Tier</label>
+                  <select id="quoteComfort" name="comfortTier">
+                    <option value="Mid-Range Lodges &amp; Tented Camps">Mid-Range Lodges &amp; Tented Camps</option>
+                    <option value="Budget / Private Camping">Budget / Private Camping</option>
+                    <option value="Comfort Plus &amp; Luxury Lodges">Comfort Plus &amp; Luxury Lodges</option>
+                  </select>
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="quotePackage">Safari or Trekking Package</label>
+                  <select id="quotePackage" name="packageSlug">
+                    <option value="custom">Custom Tailor-Made Tanzania Safari</option>
+                    <option value="serengeti-ngorongoro-classic-safari">5-Day Serengeti &amp; Ngorongoro Classic Safari (From $1,890 pp)</option>
+                    <option value="great-migration-serengeti-safari">7-Day Great Migration &amp; Big Five Expedition (From $2,750 pp)</option>
+                    <option value="kilimanjaro-machame-route-trek">7-Day Mount Kilimanjaro Machame Route Climb (From $2,150 pp)</option>
+                    <option value="tarangire-manyara-ngorongoro-safari">4-Day Northern Circuit Highlights Safari (From $1,350 pp)</option>
+                    <option value="safari-and-zanzibar-bush-to-beach">9-Day Tanzania Safari &amp; Zanzibar Beach Escape (From $3,290 pp)</option>
+                    <option value="tarangire-crater-family-adventure">3-Day Tarangire &amp; Ngorongoro Express Safari (From $980 pp)</option>
+                  </select>
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="quoteNotes">Parks, Interests &amp; Special Notes *</label>
+                  <textarea id="quoteNotes" name="notes" rows="5" placeholder="Tell us how many days you have, any parks you want to include, dietary needs, or if you want to add Zanzibar." required></textarea>
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group full-width">
+                  <button type="submit" class="primary-button">Request My Free Quote</button>
+                </div>
+              </form>
+            </div>
+
+            <aside>
+              <div class="form-sidebar-card">
+                <h3>What Your Quote Includes</h3>
+                <ul class="price-trust-list" style="margin-bottom: 0;">
+                  <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i><span>Full day-by-day driving and flight schedule</span></li>
+                  <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i><span>Confirmed park fees and conservation charges</span></li>
+                  <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i><span>Two or three lodge options matched to your budget</span></li>
+                  <li><i class="fa-solid fa-check-circle" aria-hidden="true"></i><span>No obligation and zero booking pressure</span></li>
+                </ul>
+              </div>
+
+              <div class="form-sidebar-card">
+                <h3>Prefer WhatsApp?</h3>
+                <p style="color: var(--text-muted); margin-bottom: 16px;">
+                  Message our Arusha &amp; Moshi team directly if you want quick answers on availability.
+                </p>
+                <a href="https://wa.me/255726599601?text=Hello%20Kilimanjaro%20Roots%20Safaris%2C%20I%20would%20like%20a%20free%20safari%20quote." target="_blank" rel="noopener noreferrer" class="secondary-button full-width">
+                  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="inquiry-modal" id="inquiryModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="inquiryModalTitle">
+      <div class="inquiry-modal__dialog">
+        <div class="inquiry-modal__icon"><i class="fa-solid fa-check" aria-hidden="true"></i></div>
+        <h2 id="inquiryModalTitle">Free Quote Request Received</h2>
+        <p style="color: var(--text-muted); margin: 0;">
+          Asante. Our northern Tanzania planners are reviewing your travel preferences and will send a custom itinerary within 12 hours.
+        </p>
+        <div class="inquiry-modal__summary" id="inquiryModalSummary"></div>
+        <button type="button" class="primary-button" id="closeInquiryModal">Close</button>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <a class="footer-brand" href="index.html">
+              <img src="logo.jpeg" alt="Kilimanjaro Roots Safaris" width="64" height="64" loading="lazy" />
+              <span>Kilimanjaro Roots Safaris</span>
+            </a>
+            <p>
+              Authentic Tanzania from the heart. Locally rooted wildlife safaris, Mount Kilimanjaro expeditions, and coastal Zanzibar holidays arranged directly from northern Tanzania.
+            </p>
+            <p class="footer-credentials">Private 4x4 Fleet | Certified Local Guides | Custom Routes</p>
+          </div>
+
+          <div class="footer-column">
+            <p class="footer-heading">Explore</p>
+            <nav class="footer-nav-clean" aria-label="Footer navigation">
+              <a href="index.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Home</a>
+              <a href="about.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> About Us</a>
+              <a href="packages.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Safari Packages</a>
+              <a href="destinations.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Destinations</a>
+              <a href="contact.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Contact</a>
+              <a href="free-quote.html"><i class="fa-solid fa-angle-right" aria-hidden="true"></i> Get a Free Quote</a>
+            </nav>
+          </div>
+
+          <div class="footer-column">
+            <p class="footer-heading">Arusha &amp; Moshi Desk</p>
+            <p>Speak directly with our safari planners for route advice, park timing, and custom quotes.</p>
+            <address class="footer-address-clean">
+              <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+255726599601">+255 726 599 601 (0726 599 601)</a></p>
+              <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:kilimanjarorootssafaris@gmail.com">kilimanjarorootssafaris@gmail.com</a></p>
+              <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <span>Arusha &amp; Moshi, Northern Tanzania</span></p>
+            </address>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Kilimanjaro Roots Safaris. All rights reserved.</span>
+          <div class="footer-social">
+            <a href="https://wa.me/255726599601" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="mailto:kilimanjarorootssafaris@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="floating-actions">
+      <a href="https://wa.me/255726599601?text=Hello%20Kilimanjaro%20Roots%20Safaris%2C%20I%20would%20like%20to%20inquire%20about%20a%20safari." target="_blank" rel="noopener noreferrer" class="floating-btn whatsapp-btn" aria-label="Chat with us on WhatsApp" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      </a>
+      <button type="button" class="floating-btn scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" title="Scroll to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
